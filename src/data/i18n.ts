@@ -7,8 +7,8 @@ export interface LocalizedText {
 
 export const UI_COPY = {
   docTitle: {
-    en: 'Alicia Bakes — Artisan Home Bakery',
-    id: 'Alicia Bakes — Portofolio Kue & Roti Rumahan',
+    en: "Alicia's Little Bakery",
+    id: "Alicia's Little Bakery",
   },
   nav: {
     celebration: { en: 'A little celebration.', id: 'Sedikit perayaan.' },
