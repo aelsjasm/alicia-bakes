@@ -126,6 +126,30 @@ export const PRODUCTS: Product[] = [
     images: ['/images/cake/IMG-20261022-WA0005.jpg'],
   },
   {
+    id: 'bolu-sarang-semut',
+    name: {
+      en: 'Sarang Semut Caramel Cake',
+      id: 'Bolu Sarang Semut Karamel',
+    },
+    category: 'cake',
+    categoryLabel: { en: 'Cake', id: 'Kue' },
+    subcategory: { en: 'Traditional Cake', id: 'Kue Klasik' },
+    tagline: {
+      en: 'Deep burnt-sugar caramel cake with signature springy honeycomb tunnels.',
+      id: 'Kue karamel gula gosong dengan rongga sarang lebah yang lembut dan kenyal.',
+    },
+    description: {
+      en: 'Baked slow with hand-caramelized sugar and butter for a rich toffee-amber aroma and moist, springy honeycomb crumb in every slice.',
+      id: 'Dipanggang perlahan dengan karamel gula buatan tangan dan mentega, menghasilkan aroma karamel pekat serta tekstur bersarang yang lembap dan kenyal di tiap potongan.',
+    },
+    batchInfo: {
+      en: 'Sliced loaf or whole 20 cm ring',
+      id: 'Potongan loyang atau utuh 20 cm',
+    },
+    badge: { en: 'Classic', id: 'Klasik' },
+    images: ['/images/cake/IMG-20261214-WA0000.jpg'],
+  },
+  {
     id: 'classic-pineapple-nastar',
     name: {
       en: 'Classic Pineapple Nastar',

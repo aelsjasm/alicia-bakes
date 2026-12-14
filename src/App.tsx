@@ -22,7 +22,7 @@ const HERO_SLIDES = [
   },
   {
     key: 'cookies' as const,
-    src: '/images/cookies/mix-nk/IMG_20261107_173347.jpg',
+    src: '/images/cookies/choco-cookies/IMG_20250327_125412.jpg',
     alt: {
       en: 'Assorted jars of golden nastar and cheddar kastengel cookies',
       id: 'Stoples nastar nanas dan kastengel keju cheddar buatan Alicia Bakes',
@@ -55,7 +55,7 @@ const COOKIE_SUBFILTERS: { key: CookieSubKey; labelKey: keyof typeof UI_COPY.coo
 ];
 
 export function App() {
-  const [lang, setLang] = useState<Lang>('en');
+  const [lang, setLang] = useState<Lang>('id');
   const [activeCategory, setActiveCategory] = useState<CategoryId>('all');
   const [cookieSub, setCookieSub] = useState<CookieSubKey>('all');
   const [heroIdx, setHeroIdx] = useState(0);
@@ -125,19 +125,8 @@ export function App() {
             Alicia Bakes
           </a>
 
-          <nav className="nav-links" aria-label="Primary navigation">
-            <a href="#menu" className="nav-link nav-hide-mobile">
-              {UI_COPY.nav.celebration[lang]}
-            </a>
-            <a href="#kitchen" className="nav-link nav-hide-mobile">
-              {UI_COPY.nav.kitchen[lang]}
-            </a>
-            <a href="#story" className="nav-link nav-hide-mobile">
-              {UI_COPY.nav.story[lang]}
-            </a>
-            <a href="#menu" className="nav-link-cta nav-hide-mobile">
-              {UI_COPY.nav.cta[lang]} <span aria-hidden="true">↗</span>
-            </a>
+          <div className="nav-links">
+            <span className="header-tagline">Baked with heart</span>
 
             <div className="lang-switcher" role="group" aria-label="Language">
               <button
@@ -157,7 +146,7 @@ export function App() {
                 ID
               </button>
             </div>
-          </nav>
+          </div>
         </div>
       </header>
 

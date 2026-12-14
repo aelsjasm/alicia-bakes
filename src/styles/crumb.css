@@ -184,6 +184,15 @@ a {
   gap: 6px;
 }
 
+.header-tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.0625rem;
+  color: var(--cocoa-soft);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
 .nav-hide-mobile {
   display: none;
 }

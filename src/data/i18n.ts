@@ -10,12 +10,6 @@ export const UI_COPY = {
     en: "Alicia's Little Bakery",
     id: "Alicia's Little Bakery",
   },
-  nav: {
-    celebration: { en: 'A little celebration.', id: 'Sedikit perayaan.' },
-    kitchen: { en: 'From the kitchen', id: 'Dari dapur' },
-    story: { en: 'Hello, I’m Alicia.', id: 'Halo, aku Alicia.' },
-    cta: { en: 'Browse collection', id: 'Lihat koleksi' },
-  },
   hero: {
     eyebrow: {
       en: 'HOME BAKERY PORTFOLIO · BY ALICIA',
