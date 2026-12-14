@@ -239,7 +239,12 @@ export const PRODUCTS: Product[] = [
       en: 'Box of 5 or 10 chunky cookies',
       id: 'Kotak isi 5 atau 10 keping',
     },
-    images: ['/images/cookies/IMG_20261204_183447.jpg'],
+    images: [
+      '/images/cookies/choco-cookies/IMG_20250327_125412.jpg',
+      '/images/cookies/choco-cookies/IMG_20250327_125450.jpg',
+      '/images/cookies/choco-cookies/IMG_20250327_125522.jpg',
+      '/images/cookies/choco-cookies/IMG_20261204_183447.jpg'
+    ],
   },
   {
     id: 'toasted-oat-milk-loaves',
