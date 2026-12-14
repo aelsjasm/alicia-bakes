@@ -13,19 +13,19 @@ import { ProductModal } from './components/ProductModal';
 
 const HERO_SLIDES = [
   {
+    key: 'cookies' as const,
+    src: '/images/cookies/choco-cookies/IMG_20250327_125412.jpg',
+    alt: {
+      en: 'Thick brown-butter & double-cocoa cookies loaded with dark chocolate chunks.',
+      id: 'Cookies tebal rasa brown-butter & cokelat pekat bertabur potongan cokelat hitam.',
+    },
+  },
+  {
     key: 'breads' as const,
     src: '/images/breads/IMG_20261114_072700.jpg',
     alt: {
       en: 'Warm toasted oat milk loaves in a woven basket',
       id: 'Roti susu oat panggang hangat di dalam keranjang anyaman',
-    },
-  },
-  {
-    key: 'cookies' as const,
-    src: '/images/cookies/choco-cookies/IMG_20250327_125412.jpg',
-    alt: {
-      en: 'Assorted jars of golden nastar and cheddar kastengel cookies',
-      id: 'Stoples nastar nanas dan kastengel keju cheddar buatan Alicia Bakes',
     },
   },
   {
