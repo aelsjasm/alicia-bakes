@@ -122,7 +122,12 @@ export function App() {
       <header className="site-header">
         <div className="container header-inner">
           <a href="#top" className="brand-mark">
-            Alicia Bakes
+            <img
+              src="/icon.png"
+              alt="Alicia Bakes logo"
+              className="brand-logo"
+            />
+            <span>Alicia Bakes</span>
           </a>
 
           <div className="nav-links">
@@ -397,8 +402,16 @@ export function App() {
           </div>
 
           <div className="footer-bottom">
-            <span>
-              <em>Alicia Bakes</em> · {UI_COPY.footer.bottomTag[lang]}
+            <span className="footer-brand">
+              <img
+                src="/icon.png"
+                alt=""
+                aria-hidden="true"
+                className="footer-logo"
+              />
+              <span>
+                <em>Alicia Bakes</em> · {UI_COPY.footer.bottomTag[lang]}
+              </span>
             </span>
           </div>
         </div>
